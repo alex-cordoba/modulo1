@@ -1,0 +1,1 @@
+/home/alex-cordoba/Documentos/diplomado\ arquitectura/modulo\ 1/latencia/unixDomainSocket/target/release/client: /home/alex-cordoba/Documentos/diplomado\ arquitectura/modulo\ 1/latencia/unixDomainSocket/src/clients.rs
